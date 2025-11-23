@@ -4,5 +4,162 @@ import Layout from "../layouts/Layout.astro";
 ---
 
 <Layout>
-    <Header />
+  <Header />
+  <main>
+    <div class="container">
+      <div class="text-side">
+        <h2>
+          Kits temáticos para actividades lúdicas en cursos universitarios
+        </h2>
+        <div>
+          <h4>Incluye:</h4>
+          <ul>
+            <li>Kits físicos con tarjetas, dinámicas y guías</li>
+            <li>Implementación en cursos, talleres o proyectos</li>
+            <li>Hasta 4 temas a elección</li>
+            <li>s/.150</li>
+          </ul>
+        </div>
+        <button>
+          Ver catálogo de kits
+          <svg
+            class="icon-arrow"
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M5 12h14"></path>
+            <path d="M12 5l7 7-7 7"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="text-side">
+        <h2>Ideal para facultades que quieren innovar sus clases</h2>
+        <div>
+          <h4>Incluye:</h4>
+          <ul>
+            <li>Kits físicos con tarjetas, dinámicas y guías</li>
+            <li>Implementación en cursos por facultades</li>
+            <li>Hasta 15 kits por curso</li>
+          </ul>
+        </div>
+        <button>
+          Solicitar propuestas institucional
+          <svg
+            class="icon-arrow"
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M5 12h14"></path>
+            <path d="M12 5l7 7-7 7"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </main>
 </Layout>
+
+<style>
+  main {
+    height: calc(100vh - 12rem);
+    padding: 1rem 4rem 5rem 4rem;
+  }
+
+  .container {
+    height: 100%;
+    width: 100%;
+    margin: 0 auto;
+    padding: 1rem;
+    background-color: var(--color-primary);
+    border-radius: 1.5rem;
+    display: flex;
+  }
+
+  .text-side {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    color: var(--color-white);
+    padding: 3rem;
+    padding-right: 7rem;
+    margin-top: 3rem;
+  }
+
+  .text-side h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0;
+    line-height: 3.5rem;
+  }
+
+  .image-side {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .text-side p {
+    font-size: 1.3rem;
+    line-height: 2rem;
+  }
+
+  .text-side button {
+    background-color: var(--color-white);
+    color: var(--color-dark);
+    font-size: 1.25rem;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 1rem;
+    width: fit-content;
+  }
+
+  .text-side button div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-dark);
+    color: var(--color-white);
+    border-radius: 50%;
+    width: 3rem;
+    height: 3rem;
+  }
+
+  ul {
+    & > :not(:last-child) {
+      --tw-space-y-reverse: 0;
+      margin-block-start: calc(1px * var(--tw-space-y-reverse));
+      margin-block-end: calc(16px * calc(1 - var(--tw-space-y-reverse)));
+    }
+  }
+
+  h4 {
+    font-size: 1.125rem;
+  }
+
+  li {
+    font-size: 1rem;
+  }
+</style>
