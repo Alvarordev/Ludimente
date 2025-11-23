@@ -1,0 +1,132 @@
+---
+const currentPath = Astro.url.pathname;
+const normalize = (p: string) => (p || "").replace(/\/$/, "") || "/";
+const isActive = (href: string) => normalize(href) === normalize(currentPath);
+---
+
+
+<header>
+  <div class="container">
+    <div class="logo">
+        <img src="/src/assets/logo-ludimente.png" alt="LudiMente Logo"/>
+    </div>
+
+    <ul class="links">
+      <li>
+        <a class={`nav-link ${isActive("/") ? "active" : ""}`} href="/"
+          >Inicio</a
+        >
+      </li>
+      <li>
+        <a
+          class={`nav-link ${isActive("/nosotros") ? "active" : ""}`}
+          href="/nosotros">Nosotros</a
+        >
+      </li>
+      <li>
+        <a
+          class={`nav-link ${isActive("/servicios") ? "active" : ""}`}
+          href="/servicios">Servicios</a
+        >
+      </li>
+      <li>
+        <a
+          class={`nav-link ${isActive("/contacto") ? "active" : ""}`}
+          href="/contacto">Contacto</a
+        >
+      </li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="sign-up">
+        Sign up
+        <svg
+          class="icon-arrow"
+          xmlns="http://www.w3.org/2000/svg"
+          width="16"
+          height="16"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+          ><path d="M5 12h14"></path><path d="M12 5l7 7-7 7"></path></svg
+        >
+      </button>
+    </div>
+  </div>
+</header>
+
+<style>
+
+  header {
+    width: 100%;
+    padding: 0 4rem;
+    box-sizing: border-box;
+  }
+
+  .container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    flex: 1;
+  }
+
+  .nav-actions {
+    display: flex;
+    flex: 1; 
+    justify-content: flex-end; 
+  }
+
+  .links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    margin: 0;
+    font-size: larger;
+    align-items: center;
+    color: var(--color-white);
+  }
+
+  .links a {
+    all: unset;
+    cursor: pointer;
+    color: inherit;
+    padding: 0.1rem 0.15rem;
+    transition: opacity 0.2s;
+  }
+
+  .links a.active {
+    font-weight: bolder;
+  }
+
+  .sign-up {
+    background-color: var(--color-white);
+    font-size: larger;
+    border: none;
+    padding: 0.5rem 1.5rem;
+    border-radius: 20px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .icon-arrow {
+    width: 1em;
+    height: 1em;
+    display: inline-block;
+  }
+
+  .logo img {
+    height: 12rem;
+    width: auto;
+  }
+</style>

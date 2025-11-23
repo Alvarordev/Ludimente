@@ -1,0 +1,103 @@
+---
+import Header from "../components/Header.astro";
+import ImageShape from "../components/ImageShape.astro";
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout>
+  <Header />
+  <main>
+    <div class="container">
+      <div class="text-side">
+        <h2>Misión</h2>
+        <p>
+          Impulsar el aprendizaje universitario a través de juegos educativos que aumenten la motivación, refuercen conocimientos y fortalezcan habilidades blandas en estudiantes y docentes.
+        </p>
+        <h2>Visión</h2>
+        <p>
+          Convertirnos en la principal propuesta educativa innovadora en
+          Latinoamérica, transformando la experiencia universitaria con
+          dinámicas interactivas que preparen mejor a los futuros profesionales.
+        </p>
+      </div>
+      <div class="image-side">
+        <ImageShape />
+      </div>
+    </div>
+  </main>
+</Layout>
+
+<style>
+  main {
+    height: calc(100vh - 12rem);
+    padding: 1rem 4rem 5rem 4rem;
+  }
+
+  .container {
+    height: 100%;
+    width: 100%;
+    margin: 0 auto;
+    padding: 1rem;
+    background-color: var(--color-primary);
+    border-radius: 1.5rem;
+    display: flex;
+  }
+
+  .text-side {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+    color: var(--color-white);
+    padding: 3rem;
+    padding-right: 7rem;
+  }
+
+  .text-side h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 0;
+    line-height: 3.5rem;
+    text-transform: uppercase;
+  }
+
+  .image-side {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .text-side p {
+    font-size: 1.3rem;
+    line-height: 2rem;
+  }
+
+  .text-side button {
+    background-color: var(--color-white);
+    color: var(--color-dark);
+    font-size: 1.25rem;
+    border: none;
+    padding: 0.2rem 0.2rem 0.2rem 1rem;
+    border-radius: 50px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 1rem;
+    width: fit-content;
+  }
+
+  .text-side button div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-dark);
+    color: var(--color-white);
+    border-radius: 50%;
+    width: 3rem;
+    height: 3rem;
+  }
+</style>

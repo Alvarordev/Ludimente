@@ -1,3 +1,9 @@
+---
+import { Font } from 'astro:assets';
+---
+
+<Font cssVariable='--font-poppins' preload />
+
 <!doctype html>
 <html lang="en">
 	<head>
@@ -12,11 +18,27 @@
 	</body>
 </html>
 
-<style>
+<style is:global>
+	/* Define variables para los colores de mi pagina: bg: #D1D19C primary: #9AC4C6 dark: #13072E white: #FFFFFF */
+	:root {
+		--color-bg: #D1D19C;
+		--color-primary: #9AC4C6;
+		--color-dark: #13072E;
+		--color-white: #FFFFFF;
+	}
+
 	html,
 	body {
 		margin: 0;
 		width: 100%;
 		height: 100%;
+		background-color: var(--color-bg);
+		font-family: var(--font-poppins);
 	}
+
+	*,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
 </style>

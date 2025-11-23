@@ -1,0 +1,32 @@
+<div class="polygon-container">
+  <img
+    src="/src/assets/image_0.png"
+    alt="Imagen recortada en forma de polígono con esquinas redondeadas"
+    class="polygon-shape"
+  />
+</div>
+
+<style>
+  .polygon-container {
+    height: 60vh;
+    overflow: hidden;
+    aspect-ratio: 1 / 1;
+  }
+
+  .polygon-shape {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ajusta la imagen dentro del contenedor */
+    clip-path: polygon(
+      50% 0%,
+      90% 12%,
+      100% 50%,
+      90% 88%,
+      50% 100%,
+      10% 88%,
+      0% 50%,
+      10% 12%
+    );
+    /* Ajusta los porcentajes para redondear las esquinas según la forma deseada */
+  }
+</style>
